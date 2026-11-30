@@ -7,10 +7,14 @@ def student_details(name, usn, college, city):
     }
 if __name__=="__main__":
 
-    name=input("Enter Student name:")
-    usn=input("Enter USN:")
-    college=input("Enter College name:")
-    city=input("Enter City name:")
+    name=sys.argv[1]
+    usn=sys.argv[2]
+    college=sys.argv[3]
+    city=sys.argv[4]
 
+    
     print("\n ---Student Details--")
-    print(student_details(name, usn, college, city))
+    print("Name:",name)
+    print("USN:",usn)
+    print("College:",college)
+    print("city:",city)
