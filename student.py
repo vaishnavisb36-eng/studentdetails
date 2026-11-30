@@ -1,3 +1,5 @@
+
+import sys
 def student_details(name, usn, college, city):
     return{
         "name":name,
